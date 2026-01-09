@@ -1,0 +1,58 @@
+# Large data files
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.pt
+*.pth
+
+# Output and logs
+output/
+*.log
+nohup.out
+
+# WandB
+wandb/
+**/wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large CSV files (keep small ones)
+# Uncomment if needed:
+# *.csv
+
+# Diagnostics
+diagnostics_*.csv
+
+# Large model/checkpoint files
+multidcp_baseline_de
+*.zip
